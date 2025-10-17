@@ -8,6 +8,8 @@
 
 
 Project Link-1: https://medium.com/@ujjwalsapkota005/building-a-secure-scalable-and-automated-cloud-native-platform-on-aws-with-eks-gitops-and-76a0ca36d276
+
+
 Project Link-YouTube: https://www.youtube.com/watch?v=0rDIt3dlrV4&t=30s
 
 EasyShop is a modern, full-stack e-commerce platform built with Next.js 14, TypeScript, and MongoDB. It features a beautiful UI with Tailwind CSS, secure authentication, real-time cart updates, and a seamless shopping experience.
